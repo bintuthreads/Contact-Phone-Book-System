@@ -1,0 +1,14 @@
+C:\Users\HP\Music\Contact Phone Book System\bin\Debug\net8.0\Contact Phone Book System.exe
+C:\Users\HP\Music\Contact Phone Book System\bin\Debug\net8.0\Contact Phone Book System.deps.json
+C:\Users\HP\Music\Contact Phone Book System\bin\Debug\net8.0\Contact Phone Book System.runtimeconfig.json
+C:\Users\HP\Music\Contact Phone Book System\bin\Debug\net8.0\Contact Phone Book System.dll
+C:\Users\HP\Music\Contact Phone Book System\bin\Debug\net8.0\Contact Phone Book System.pdb
+C:\Users\HP\Music\Contact Phone Book System\obj\Debug\net8.0\Contact Phone Book System.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\HP\Music\Contact Phone Book System\obj\Debug\net8.0\Contact Phone Book System.AssemblyInfoInputs.cache
+C:\Users\HP\Music\Contact Phone Book System\obj\Debug\net8.0\Contact Phone Book System.AssemblyInfo.cs
+C:\Users\HP\Music\Contact Phone Book System\obj\Debug\net8.0\Contact Phone Book System.csproj.CoreCompileInputs.cache
+C:\Users\HP\Music\Contact Phone Book System\obj\Debug\net8.0\Contact Phone Book System.dll
+C:\Users\HP\Music\Contact Phone Book System\obj\Debug\net8.0\refint\Contact Phone Book System.dll
+C:\Users\HP\Music\Contact Phone Book System\obj\Debug\net8.0\Contact Phone Book System.pdb
+C:\Users\HP\Music\Contact Phone Book System\obj\Debug\net8.0\Contact Phone Book System.genruntimeconfig.cache
+C:\Users\HP\Music\Contact Phone Book System\obj\Debug\net8.0\ref\Contact Phone Book System.dll
